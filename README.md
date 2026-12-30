@@ -5,6 +5,7 @@ One-page app for kitchen stock, meal planning, shopping and recipes. Everything 
 - **Stock:** cooked meals, part-made items and raw ingredients, in the fridge, freezer, cupboard or spice rack.
 - **Recipes:** core ingredients decide whether a dish can be cooked. Optional extras still go on the shopping list.
 - **Look-alikes:** a new recipe is compared with existing ones and can be merged into one.
-- **Data:** saved in the browser (`localStorage`, key `kitchen1`). It is not in this repo and does not sync between devices.
+- **Counting:** meat and fish in portions of about 175g, tins by number, everything else full, low or out.
+- **Data:** saved in the browser (`localStorage`, key `kitchen1`) after every change. **Save to GitHub** writes `kitchen-data.json` to the `data` branch, which is public. It needs a fine-grained key with Contents read and write on this repo only, kept in the browser and never in the saved data.
 
-Not built yet: receipt photos, YouTube and web links, backup and sync.
+Not built yet: receipt photos, YouTube and web links, automatic sync between devices.
