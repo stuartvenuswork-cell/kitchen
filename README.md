@@ -8,7 +8,9 @@ One-page app for kitchen stock, meal planning, shopping and recipes. Everything 
 - **Plates and cook-ups:** a plate is a cooked protein, veg, starch and sauce. The Prep tab builds plates from cooked portions (saved on the plan as `b:id,id`) and keeps a batch-cooking list (`S.batch`) whose ingredients go on the shopping list.
 - **Quick add:** the Shop tab takes typed items like `2 tins of tomatoes` or `400g beef mince`, as bought or to buy.
 - **Meal prep:** cooked portions and prepped ingredients count towards recipes that use them.
-- **Look-alikes:** a new recipe is compared with existing ones and can be merged into one.
+- **Look-alikes and new recipes:** two recipes are shown side by side; each line of the final recipe is picked from one side, and the Final recipe tab marks what is added, changed or removed before saving.
+- **To review:** 13 of Sorted Food's free recipes (`SUGR` in `index.html`), with reworded methods and a link to each original. They join the recipe list only when chosen.
+- **Swaps:** `SUBS` lists what can stand in for what and how the cooking changes. Each is Always, Ask me or Never (`S.swg`), with per-dish answers in `S.sw` and your own swaps in `S.subs`.
 - **Counting:** meat and fish in portions of about 175g, tins by number, everything else full, low or out.
 - **Data:** saved in the browser (`localStorage`, key `kitchen1`) after every change. **Save to GitHub** writes `kitchen-data.json` to the `data` branch, which is public. It needs a fine-grained key with Contents read and write on this repo only, kept in the browser and never in the saved data.
 
