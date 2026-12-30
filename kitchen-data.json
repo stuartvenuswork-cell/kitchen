@@ -1579,102 +1579,6 @@
    ]
   },
   {
-   "id": "orzo",
-   "n": "Lemony chicken orzo soup",
-   "t": "Chicken",
-   "s": "4",
-   "how": "Heat the oil in a large pot over a medium-high heat. Cook the onion, pepper and fennel for 6 to 8 minutes, until starting to soften. Add the garlic for 1 minute and season.\nMince the white parts of the spring onions with the rosemary, thyme and parsley.\nMelt the butter into the pot, add the herb mix and cook for 1 minute.\nAdd the diced breast and cook for 3 minutes. Lay the thighs on top and season.\nAdd 1.9 litres of water and bring to the boil. Simmer uncovered for 45 minutes, skimming off any foam.\nLift out the thighs, throw away the skin and bones, shred the meat and return it. Bring back to the boil.\nAdd the orzo and cook for 10 minutes, stirring so it doesn't stick.\nStir in the green spring onion and lemon juice. Season and serve with the fennel fronds.",
-   "i": [
-    {
-     "t": "Chicken breast, 450g, in bite-size cubes",
-     "k": [
-      "chicken breast"
-     ],
-     "o": false
-    },
-    {
-     "t": "Chicken thighs, bone in, 450g",
-     "k": [
-      "chicken thighs"
-     ],
-     "o": false,
-     "p": 2
-    },
-    {
-     "t": "Orzo, 225g",
-     "k": [
-      "orzo"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 fennel bulb, thinly sliced, fronds kept",
-     "k": [
-      "fennel"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 red pepper, diced",
-     "k": [
-      "red pepper"
-     ],
-     "o": false
-    },
-    {
-     "t": "3 spring onions, white and green parts separated",
-     "k": [
-      "spring onions"
-     ],
-     "o": false
-    },
-    {
-     "t": "Parsley, 15g, minced",
-     "k": [
-      "parsley"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 lemon, juiced",
-     "k": [
-      "lemon"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 onion, diced",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "6 garlic cloves, minced",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Vegetable oil, 1 tbsp",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Butter, 2 tbsp",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Dried rosemary, 2 tsp",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Dried thyme, 2 tsp",
-     "k": null,
-     "o": false
-    }
-   ]
-  },
-  {
    "id": "mong",
    "n": "Mongolian beef",
    "t": "Lamb and beef",
@@ -2662,158 +2566,6 @@
    ]
   },
   {
-   "id": "harc",
-   "n": "Harissa couscous salad",
-   "t": "Chicken",
-   "s": "4",
-   "how": "~ Your ingredients say halloumi, but the method crumbles in feta and uses almonds. Fry halloumi for 1 to 2 minutes a side first.\nHeat the oven to 220C. Toast the cumin and coriander seeds in a dry pan until fragrant.\nBlitz the seeds with the harissa, 2 tbsp oil, the lemon zest and 1 tbsp lemon juice to a paste. Season.\nCut 1 onion into chunks and toss with the pepper, aubergine and half the paste. Roast for 30 minutes.\nMix 2 tbsp oil, the crumbled stock cube and a pinch of salt in a heatproof bowl. Stir in the couscous and spinach, pour over 225ml boiling water, cover and leave for 5 minutes.\nFinely slice the other onion, chop the herbs and quarter the olives. Toss into the couscous with the almonds and sun-dried tomatoes.\nSeason with the rest of the lemon juice, then add the roast veg, cheese and salad leaves.\nTear in the chicken and drizzle with the last 1 tbsp oil.",
-   "i": [
-    {
-     "t": "2 cooked chicken breasts",
-     "k": [
-      "chicken breast"
-     ],
-     "o": false
-    },
-    {
-     "t": "Harissa paste, 2 tbsp",
-     "k": [
-      "harissa"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 aubergine, in 1cm cubes",
-     "k": [
-      "aubergine"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 red pepper, in large dice",
-     "k": [
-      "red pepper"
-     ],
-     "o": false
-    },
-    {
-     "t": "1 lemon",
-     "k": [
-      "lemon"
-     ],
-     "o": false
-    },
-    {
-     "t": "Coriander, 1 bunch",
-     "k": [
-      "coriander"
-     ],
-     "o": false
-    },
-    {
-     "t": "Parsley, 1 bunch",
-     "k": [
-      "parsley"
-     ],
-     "o": false
-    },
-    {
-     "t": "Salad leaves, 100g",
-     "k": [
-      "salad leaves"
-     ],
-     "o": false
-    },
-    {
-     "t": "2 red onions",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Cumin seeds, 1 tbsp",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Coriander seeds, 2 tbsp",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Chicken stock cube, 1/2",
-     "k": null,
-     "o": false
-    },
-    {
-     "t": "Couscous, 150g",
-     "k": [
-      "couscous"
-     ],
-     "o": false
-    },
-    {
-     "t": "Spinach, 100g",
-     "k": [
-      "spinach"
-     ],
-     "o": true
-    },
-    {
-     "t": "Olives, 50g",
-     "k": [
-      "olives"
-     ],
-     "o": false
-    },
-    {
-     "t": "Sun-dried tomatoes, 50g",
-     "k": [
-      "sun-dried tomatoes"
-     ],
-     "o": false
-    },
-    {
-     "t": "Halloumi or feta, about 100g",
-     "k": [
-      "halloumi",
-      "feta"
-     ],
-     "o": false
-    },
-    {
-     "t": "Mint, 6 sprigs",
-     "k": [
-      "mint"
-     ],
-     "o": true
-    },
-    {
-     "t": "1 pomegranate",
-     "k": [
-      "pomegranate"
-     ],
-     "o": true
-    },
-    {
-     "t": "Pistachios, 50g",
-     "k": [
-      "pistachios"
-     ],
-     "o": true
-    },
-    {
-     "t": "Yoghurt, 50g",
-     "k": [
-      "yoghurt"
-     ],
-     "o": true
-    }
-   ],
-   "was": [
-    "Harissa quinoa salad"
-   ]
-  },
-  {
    "id": "bass",
    "n": "Thai sea bass and rice",
    "t": "Fish",
@@ -2956,13 +2708,6 @@
      "t": "Black or mixed beans, 400g can, drained",
      "k": [
       "black beans"
-     ],
-     "o": false
-    },
-    {
-     "t": "Liquid smoke, 20ml",
-     "k": [
-      "liquid smoke"
      ],
      "o": false
     },
@@ -3298,6 +3043,953 @@
     "Shawarma kebab"
    ],
    "ed": 1
+  },
+  {
+   "id": "tchili",
+   "n": "Turkey chilli",
+   "t": "Turkey",
+   "s": "about 6 portions (estimate)",
+   "how": "~ Fresh jalapenos work in place of the dried chillies. Leave beans out until after freezing.\nBrown the turkey in the oil over a medium-high heat until the water has gone and it colours. Lift it out.\nRemove the seeds and stems from the chillies and toast them in a dry pan for up to 5 minutes, until fragrant. Don't let them burn.\nIn the turkey pan, soften the onion, garlic and green pepper until the onion is see-through.\nAdd the passata, stock and toasted chillies and bring to the boil. Add the tortillas and cook for 5 minutes, until they fall apart.\nBlend with a hand blender until thick and smooth.\nReturn the turkey and cook for 5 minutes more, until very thick and hot all through. Stir in the oregano.\nCool quickly, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "Turkey mince, 900g",
+     "k": [
+      "turkey mince"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large green pepper, chopped",
+     "k": [
+      "green pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "Passata, 900g",
+     "k": [
+      "passata"
+     ],
+     "o": false
+    },
+    {
+     "t": "6 dried chillies, like guajillo, ancho or arbol",
+     "k": [
+      "dried chillies"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 corn tortillas, torn up, to thicken",
+     "k": [
+      "tortillas"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large onion, chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "4 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried oregano, a pinch",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 480ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "sverde",
+   "n": "Salsa verde braised chicken",
+   "t": "Chicken",
+   "s": "4 portions",
+   "how": "~ The video uses 2 tbsp of salt. That's a lot for 4 thighs, so start with 2 tsp and taste.\nSeason the chicken. Sear skin side down in the oil over a medium heat for about 5 minutes, until golden.\nBlend the tomatillos, onion, garlic, jalapeno, mint, coriander, lime juice and salt until very smooth.\nTurn the chicken and brown the other side. It doesn't need to cook through yet.\nWith the skin side up, pour in salsa until it just covers the chicken. Simmer on low for 20 to 30 minutes, until it falls off the bone (74C).\nTake the meat off the bone. Taste for salt and add a splash of vinegar if it needs sharpness.\nCool quickly, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "4 chicken thighs, bone in, skin on",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "10 tomatillos",
+     "k": [
+      "tomatillos"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 jalapeno, seeds removed",
+     "k": [
+      "jalapeno"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mint, a handful",
+     "k": [
+      "mint"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, a large handful",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lime, juiced",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 small onion, diced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "1 garlic clove",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "tchor",
+   "n": "Tofu chorizo",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "Fry the onion in the coconut oil over a medium-high heat until browned, then add the garlic.\nDrain the tofu and crumble it straight into the pan, like mince. There's no need to press it.\nCook for 7 to 10 minutes, until the liquid has gone and it starts to fry.\nStir in the chilli powder, then the chipotle and adobo sauce, soy and maple syrup.\nCook for 5 minutes, or 5 to 10 more if you like it crisp. Salt to taste.\nCool, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "Firm tofu, 2 packs, drained",
+     "k": [
+      "firm tofu"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 chipotle in adobo, plus 2 tbsp of the sauce",
+     "k": [
+      "chipotle paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coconut oil, 1 tbsp",
+     "k": [
+      "coconut oil"
+     ],
+     "o": false
+    },
+    {
+     "t": "Maple syrup, 1 tbsp",
+     "k": [
+      "maple syrup"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion, finely diced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "4 garlic cloves, sliced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chilli powder, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "bcab",
+   "n": "Braised napa cabbage",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "Sear the cabbage quarters in the oil over a medium-high heat for 2 to 3 minutes a side, until browned. Lift out.\nSoften the garlic, ginger and jalapeno in the ghee until fragrant.\nReturn the cabbage with the stock and 240ml water. Cover and bring to the boil.\nTake the lid off and reduce for 5 minutes. Cook longer for softer cabbage.\nCool, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "2 napa cabbages, quartered",
+     "k": [
+      "napa cabbage"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 3 knobs",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 small jalapeno, seeds removed",
+     "k": [
+      "jalapeno"
+     ],
+     "o": false
+    },
+    {
+     "t": "Ghee, 1 tbsp",
+     "k": [
+      "ghee"
+     ],
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 240ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "spmash",
+   "n": "Sweet potato and plantain mash",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "~ The video uses 2 tbsp of salt. Start with 2 tsp and add more to taste.\nToss the sweet potatoes and plantains with the oil and salt.\nRoast in an air fryer at 230C, or as hot as yours goes, for 20 minutes. Turn and roast for up to 20 minutes more, until soft. Check early, as air fryers vary.\nMash until smooth, or leave it chunky.\nCool, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "3 sweet potatoes, in large chunks",
+     "k": [
+      "sweet potato"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 ripe yellow plantains, in thick rounds",
+     "k": [
+      "plantain"
+     ],
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "fajmix",
+   "n": "Fajita veg mix",
+   "t": "Veggie",
+   "s": "about 4 portions (estimate)",
+   "how": "Coat the whole vegetables in oil and season well.\nGrill, barbecue or roast at about 230C until soft and lightly charred, with the skins lifting.\nCool completely and peel the peppers if you like.\nSlice the peppers and onion and cut the corn off the cob. Mix and check the seasoning.\nSpoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "2 red peppers",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 poblano or green peppers",
+     "k": [
+      "green pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 corn cobs",
+     "k": [
+      "sweetcorn"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large red onion",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "raub",
+   "n": "Roasted aubergine and chickpea mash",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "Grill or roast the aubergines whole until completely soft inside and the skin comes away.\nCover in a bowl to steam, then cool and scoop out the flesh.\nPulse in a food processor with the chickpeas, tahini, cumin, paprika and salt. Keep it chunky or blend until smooth.\nFinish with the olive oil and salt to taste.\nSpoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "2 large aubergines",
+     "k": [
+      "aubergine"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chickpeas, 2 cans, drained, about 480g",
+     "k": [
+      "chickpeas"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tahini, 80ml",
+     "k": [
+      "tahini"
+     ],
+     "o": false
+    },
+    {
+     "t": "Ground cumin, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Smoked paprika, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, a drizzle",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "crice",
+   "n": "Coriander rice",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "~ Cooked rice needs care. Cool it quickly, freeze it within an hour, and reheat it once until steaming hot.\nRinse the rice until the water runs clear.\nCook in a rice cooker with the stock and 480ml water on the normal white rice setting.\nSpread it out and stir until it stops steaming, so the coriander stays green.\nMix in the coriander and lime juice.\nSpoon into moulds and freeze straight away.",
+   "i": [
+    {
+     "t": "Coriander, a large bunch, chopped",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lime, juiced",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "Jasmine or basmati rice, 370g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 240ml",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "bbeans",
+   "n": "Black beans",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "Put everything in a pressure cooker and cover completely with water.\nCook at pressure for 18 minutes, or until completely tender. Release the steam.\nNow season with salt and pepper. Blend slightly, or keep the beans whole so they're more flexible later.\nIf it's thin, simmer until it's as thick as you like.\nCool, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "Dried black beans, 340g",
+     "k": [
+      "dried black beans"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 1 knob",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 jalapeno, seeds removed",
+     "k": [
+      "jalapeno"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "farro",
+   "n": "Farro arroz rojo",
+   "t": "Veggie",
+   "s": "about 6 portions (estimate)",
+   "how": "~ The video lists 4 cups of stock but only adds 1 cup, with 1 cup of water. Start with that and top up if it dries out.\nToast the farro in the oil over a medium-low heat for about 5 minutes, until golden.\nBlend the onion, garlic and tomatoes until very smooth.\nPour into the pan with 240ml stock, 240ml water and the jalapeno.\nCook for 15 to 20 minutes, until the grains open and are tender, adding stock if needed. Drain off any extra. Slightly under is better than over, as it cooks more when reheated.\nCool, spoon into moulds and freeze overnight.",
+   "i": [
+    {
+     "t": "Farro, 360g",
+     "k": [
+      "farro"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 tomatoes",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 jalapeno, seeds removed",
+     "k": [
+      "jalapeno"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 small onion",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "3 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, up to 960ml",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "bbq",
+   "n": "Smoky pepper BBQ sauce",
+   "t": "Sauces",
+   "s": "about 12 portions (estimate)",
+   "how": "Soften the onion and garlic in the oil over a medium-high heat.\nRemove the chilli seeds, add the chillies and fry until fragrant.\nStir in the ketchup, molasses and vinegar. Reduce for 5 to 10 minutes, stirring so it doesn't catch.\nCool slightly, then blend until very smooth.\nLoosen with stock until it pours. Keep in the fridge, or freeze in small blocks.",
+   "i": [
+    {
+     "t": "Ketchup, 480ml",
+     "k": [
+      "ketchup"
+     ],
+     "o": false
+    },
+    {
+     "t": "Molasses or black treacle, 60ml",
+     "k": [
+      "black treacle"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 ancho chilli",
+     "k": [
+      "ancho chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 cascabel or other dried chilli",
+     "k": [
+      "dried chillies"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 arbol chillies",
+     "k": [
+      "arbol chillies"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion, finely chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vinegar, 120ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 120 to 240ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "crema",
+   "n": "Coriander crema",
+   "t": "Sauces",
+   "s": "about 12 portions (estimate)",
+   "how": "~ This is a mayonnaise made with raw egg. Keep it in the fridge and use it within 2 to 3 days. Don't freeze it, because it splits. The video uses 2 tbsp of salt, so start with 1 tsp.\nBlend the egg, yolk, vinegar, mustard, garlic and salt until smooth.\nWith the blender running, add the oil very slowly at first, then faster once it thickens.\nTake out about half the mayonnaise. Add the coriander to the rest and blend until green.\nBlend the other half back in. Bottle and chill.",
+   "i": [
+    {
+     "t": "Coriander leaves, a large bunch",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Avocado or other mild oil, 480ml",
+     "k": [
+      "avocado oil"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 egg and 1 egg yolk",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vinegar, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Mustard, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "3 garlic cloves",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "sfhar",
+   "n": "Harissa-honey chicken and potato traybake",
+   "t": "Chicken",
+   "s": "about 4 (estimate)",
+   "how": "Heat the oven to 200C. Toss the potatoes on a large tray with the chopped thyme, 3 tbsp of the oil, salt and pepper.\nMix the harissa, honey, paprika, 1 tbsp oil and 2 grated garlic cloves. Coat the chicken and sit it on the tray, skin side up.\nBake for 25 to 30 minutes, adding the broccoli for the last 10, until the potatoes are soft and the chicken is cooked through (75C).\nStir half the chopped parsley and the last grated garlic clove into the creme fraiche. Dress the spinach with 1 tbsp oil and a pinch of salt.\nServe it all with the herby creme fraiche and the rest of the parsley.",
+   "src": "https://www.sortedfood.com/blog/harissa-honey-chicken-and-potato-tray-bake",
+   "i": [
+    {
+     "t": "4 chicken thighs, bone in, skin on",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "White potatoes, 400g, in chunks",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Harissa paste, 1 tbsp",
+     "k": [
+      "harissa"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tenderstem broccoli, 200g",
+     "k": [
+      "broccoli"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spinach, 100g",
+     "k": [
+      "spinach"
+     ],
+     "o": false
+    },
+    {
+     "t": "Creme fraiche, 150g",
+     "k": [
+      "creme fraiche"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh thyme, 10g",
+     "k": [
+      "thyme"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh parsley, 15g",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Olive oil, 5 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Honey, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Smoked paprika, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "3 garlic cloves",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "harc",
+   "n": "Harissa couscous salad",
+   "t": "Chicken",
+   "s": "4",
+   "how": "~ Your ingredients say halloumi, but the method crumbles in feta and uses almonds. Fry halloumi for 1 to 2 minutes a side first.\nHeat the oven to 220C. Toast the cumin and coriander seeds in a dry pan until fragrant.\nBlitz the seeds with the harissa, 2 tbsp oil, the lemon zest and 1 tbsp lemon juice to a paste. Season.\nCut 1 onion into chunks and toss with the pepper, aubergine and half the paste. Roast for 30 minutes.\nMix 2 tbsp oil, the crumbled stock cube and a pinch of salt in a heatproof bowl. Stir in the couscous and spinach, pour over 225ml boiling water, cover and leave for 5 minutes.\nFinely slice the other onion, chop the herbs and quarter the olives. Toss into the couscous with the almonds and sun-dried tomatoes.\nSeason with the rest of the lemon juice, then add the roast veg, cheese and salad leaves.\nTear in the chicken and drizzle with the last 1 tbsp oil.",
+   "i": [
+    {
+     "t": "2 cooked chicken breasts",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Harissa paste, 2 tbsp",
+     "k": [
+      "harissa"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 aubergine, in 1cm cubes",
+     "k": [
+      "aubergine"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, in large dice",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, 1 bunch",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Salad leaves, 100g",
+     "k": [
+      "salad leaves"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 red onions",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cumin seeds, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Coriander seeds, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock cube, 1/2",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Mint, 6 sprigs",
+     "k": [
+      "mint"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 pomegranate",
+     "k": [
+      "pomegranate"
+     ],
+     "o": true
+    },
+    {
+     "t": "Pistachios, 50g",
+     "k": [
+      "pistachios"
+     ],
+     "o": true
+    },
+    {
+     "t": "Yoghurt, 50g",
+     "k": [
+      "yoghurt"
+     ],
+     "o": true
+    },
+    {
+     "t": "Parsley, 1 bunch",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Couscous, 150g",
+     "k": [
+      "couscous"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spinach, 100g",
+     "k": [
+      "spinach"
+     ],
+     "o": true
+    },
+    {
+     "t": "Olives, 50g",
+     "k": [
+      "olives"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sun-dried tomatoes, 50g",
+     "k": [
+      "sun-dried tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Halloumi or feta, about 100g",
+     "k": [
+      "halloumi",
+      "feta"
+     ],
+     "o": false
+    }
+   ],
+   "was": [
+    "Harissa quinoa salad",
+    "Roasted harissa chicken and veg quinoa salad"
+   ],
+   "src": "https://www.sortedfood.com/blog/roasted-harissa-chicken-and-veg-salad"
+  },
+  {
+   "id": "orzo",
+   "n": "Lemony chicken orzo soup",
+   "t": "Chicken",
+   "s": "4",
+   "how": "Heat the oil in a large pot over a medium-high heat. Cook the onion, pepper and fennel for 6 to 8 minutes, until starting to soften. Add the garlic for 1 minute and season.\nMince the white parts of the spring onions with the rosemary, thyme and parsley.\nMelt the butter into the pot, add the herb mix and cook for 1 minute.\nAdd the diced breast and cook for 3 minutes. Lay the thighs on top and season.\nAdd 1.9 litres of water and bring to the boil. Simmer uncovered for 45 minutes, skimming off any foam.\nLift out the thighs, throw away the skin and bones, shred the meat and return it. Bring back to the boil.\nAdd the orzo and cook for 10 minutes, stirring so it doesn't stick.\nStir in the green spring onion and lemon juice. Season and serve with the fennel fronds.",
+   "i": [
+    {
+     "t": "Chicken thighs, bone in, 450g",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false,
+     "p": 2
+    },
+    {
+     "t": "Orzo, 225g",
+     "k": [
+      "orzo"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, diced",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 spring onions, white and green parts separated",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chicken breast, 450g, in bite-size cubes",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 fennel bulb, thinly sliced, fronds kept",
+     "k": [
+      "fennel"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 15g, minced",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion, diced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Butter, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried rosemary, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried thyme, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Smoked paprika, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chilli flakes, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ],
+   "was": [
+    "One-tray Greek chicken orzo with feta"
+   ],
+   "src": "https://www.sortedfood.com/blog/one-tray-greek-style-chicken-orzo-with-feta"
   }
  ],
  "stock": {
@@ -3380,7 +4072,7 @@
    "v": 2
   },
   "fennel": {
-   "v": 2
+   "v": 0
   },
   "garlic": {
    "v": 2
@@ -3395,22 +4087,22 @@
    "v": 2
   },
   "rosemary": {
-   "v": 2
+   "v": 0
   },
   "thyme": {
-   "v": 2
+   "v": 0
   },
   "bacon": {
    "v": 1
   },
   "beef mince": {
-   "v": 1
+   "v": 4
   },
   "lamb shoulder": {
-   "v": 1
+   "v": 2
   },
   "pork mince": {
-   "v": 1
+   "v": 4
   },
   "pork shoulder": {
    "v": 7,
@@ -3554,6 +4246,22 @@
   "lamb shank": {
    "v": 1,
    "l": "fre"
+  },
+  "kimchi": {
+   "v": 2,
+   "l": "fri"
+  },
+  "beef steak": {
+   "v": 1
+  },
+  "chilli sauce": {
+   "v": 2
+  },
+  "white wine": {
+   "v": 2
+  },
+  "eggs": {
+   "v": 2
   }
  },
  "plan": {
@@ -3562,7 +4270,8 @@
  "sw": {},
  "keep": [
   "lbas,lrose",
-  "bass,tprawn"
+  "bass,tprawn",
+  "honsal,sfhar"
  ],
  "man": [
   "cider vinegar"
@@ -3593,13 +4302,40 @@
    ]
   }
  ],
- "ver": 4,
- "at": 1798641755410,
+ "ver": 5,
+ "at": 1798651317325,
  "bk": 1798638568394,
  "dis": {
   "teri": "2026-12-30",
   "veg": "2026-12-30",
   "tprawn": "2026-12-30"
  },
- "gh": 1798641764209
+ "gh": 1798654563454,
+ "sugx": {
+  "sfhal": 1,
+  "sfhqs": 1,
+  "sfgor": 1
+ },
+ "swg": {
+  "pork tenderloin>pork shoulder": "ask",
+  "pork tenderloin>pork belly": "yes",
+  "turkey mince>beef mince": "yes",
+  "turkey mince>pork mince": "yes",
+  "green pepper>red pepper": "yes",
+  "dried chillies>ancho chilli": "yes",
+  "dried chillies>arbol chillies": "yes",
+  "orzo>pasta shapes": "no",
+  "pork shoulder>pork belly": "yes",
+  "chicken thighs>chicken breast": "yes",
+  "chicken legs>chicken thighs": "yes"
+ },
+ "batch": [
+  "spmash",
+  "crice"
+ ],
+ "pq": [
+  "tom",
+  "pep",
+  "ric"
+ ]
 }
