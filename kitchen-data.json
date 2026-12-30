@@ -1,0 +1,3605 @@
+{
+ "r": [
+  {
+   "id": "dump",
+   "n": "Bao dumplings",
+   "t": "Pork",
+   "s": "about 30 dumplings, 4 people (estimate)",
+   "how": "~ Your note lists ingredients but few amounts and no method, so the amounts, wrappers and steps here are suggestions.\nChop the cabbage finely, toss with 1/2 tsp salt, leave 10 minutes, then squeeze out the water.\nMix with the mince, egg, half the garlic, ginger, water chestnuts, 3 of the spring onions, 2 tbsp soy, half the sesame oil, half the sugar, the mustard and some pepper.\nPut about 15g of filling in each wrapper. Wet the edge, fold and press to seal.\nHeat the vegetable oil in a lidded frying pan over a medium-high heat. Fry the dumplings flat side down for 2 to 3 minutes, until golden.\nAdd 80ml water, cover and steam for 6 to 7 minutes, until the filling is cooked right through. Uncover and crisp for 1 minute.\nStir the remaining soy, vinegar, sesame oil, sugar, garlic, spring onion and the chilli sauce together for the dip.",
+   "i": [
+    {
+     "t": "Minced pork, beef or turkey, 450g",
+     "k": [
+      "pork mince",
+      "beef mince"
+     ],
+     "o": false
+    },
+    {
+     "t": "Bok choy or napa cabbage, 200g",
+     "k": [
+      "napa cabbage",
+      "pak choi"
+     ],
+     "o": false
+    },
+    {
+     "t": "Bamboo shoots or water chestnuts, 40g",
+     "k": [
+      "water chestnuts"
+     ],
+     "o": false
+    },
+    {
+     "t": "4 spring onions",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 15g",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "30 dumpling wrappers",
+     "k": [
+      "dumpling wrappers"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chilli garlic sauce, 1 tsp, for the dip",
+     "k": [
+      "chilli sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 egg",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "3 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sugar, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 5 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sesame oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice vinegar, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dijon mustard, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "panko",
+   "n": "Panko prawns",
+   "t": "Fish",
+   "s": "about 4 (estimate)",
+   "how": "~ Your note has the ingredients and a link. The frying time and temperature are suggestions.\nSeason the prawns with 1/2 tsp each of salt, pepper and garlic powder.\nSet up three bowls: flour mixed with the paprika, beaten eggs, and the panko.\nDip each prawn in flour, then egg, then panko, pressing the crumbs on.\nHeat the oil to 190C. Fry in small batches for 1 1/2 to 2 minutes, until golden and the prawns are pink all through.\nDrain on kitchen paper and serve straight away.",
+   "i": [
+    {
+     "t": "Raw prawns, peeled, tails on, 450g",
+     "k": [
+      "prawns"
+     ],
+     "o": false
+    },
+    {
+     "t": "Panko crumbs, 60g",
+     "k": [
+      "panko"
+     ],
+     "o": false
+    },
+    {
+     "t": "Plain flour, 125g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 eggs",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Paprika, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic powder, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, about 1 litre, for frying",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "ksauce",
+   "n": "Korean sauce",
+   "t": "Sauces",
+   "s": "coats about 4 portions (estimate)",
+   "how": "~ Your note had no method, so these steps are suggested.\nWarm the vegetable oil in a small pan over a medium heat. Cook the garlic and ginger for 30 seconds without browning.\nAdd everything except the sesame oil and stir until smooth.\nSimmer for 3 to 4 minutes, stirring, until glossy and thick enough to coat a spoon.\nTake off the heat, stir in the sesame oil and toss with fried prawns or chicken.",
+   "i": [
+    {
+     "t": "Gochujang, 2 tbsp",
+     "k": [
+      "gochujang"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 2 tsp minced, about 10g",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "Honey, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Brown sugar, 4 tbsp, 50g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 4 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sesame oil, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "batter",
+   "n": "Battered fish",
+   "t": "Fish",
+   "s": "2",
+   "how": "~ The ingredients photo cuts off after the beer, so something may be missing.\nCut each fillet into 3 or 4 pieces and pat them very dry.\nStir the tapioca flour, garlic powder, paprika, cayenne, egg and beer with 1/2 tsp salt and 1/4 tsp pepper into a smooth batter.\nPour about 2cm of oil into a frying pan and heat over medium to medium-high.\nCoat each piece well in batter and lower it into the oil.\nFry for about 2 minutes a side. The fish should be opaque and flake easily.\nDrain on kitchen paper for 2 minutes, then sprinkle with sea salt.",
+   "i": [
+    {
+     "t": "2 cod fillets, 170g each",
+     "k": [
+      "white fish"
+     ],
+     "o": false,
+     "p": 2
+    },
+    {
+     "t": "Tapioca flour, 60g",
+     "k": [
+      "tapioca flour"
+     ],
+     "o": false
+    },
+    {
+     "t": "Beer, 60ml",
+     "k": [
+      "beer"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 egg",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic powder, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Paprika, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cayenne, 1/8 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, for shallow frying",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "pulled",
+   "n": "Pulled pork (sweet barbacoa)",
+   "t": "Pork",
+   "s": "8",
+   "how": "Fry onions then tomato paste.\nStir the sugar, chilli powder, paprika, onion powder, garlic powder, 3/4 tsp salt, 1/4 tsp pepper, stock.\nAdd the pork and turn it to coat.\nCooking Dutch oven on 40 degrees 180 43 to 4 hours checking every half hour for the last\nLift out and shred the pork, throwing away the big pieces of fat. Skim the fat off the liquid.\nReturn the pork to the liquid and keep on warm for 1 to 3 hours to soak it up. Taste, and add more sugar if you like it sweeter.",
+   "i": [
+    {
+     "t": "Pork shoulder, 1.4 kg",
+     "k": [
+      "pork shoulder"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomato puree, 1 1/2 tbsp",
+     "k": [
+      "tomato puree"
+     ],
+     "o": false
+    },
+    {
+     "t": "Light brown sugar, 150g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chilli powder, 2 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Paprika, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Onion powder, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic powder, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 480ml",
+     "k": null,
+     "o": false
+    }
+   ],
+   "ed": 1,
+   "w": [
+    "tortillas",
+    "rice",
+    "peppers"
+   ]
+  },
+  {
+   "id": "chsal",
+   "n": "Chicken salad sandwich",
+   "t": "Sandwiches",
+   "s": "at least 6 sandwiches",
+   "how": "Bring the cream to a bare simmer in a saucepan. Squeeze in the lemon, or just half for less tang, and stir. It thickens quickly.\nCool the dressing completely in the fridge before using it.\nPick the meat off the chicken in small chunks and cut the corn off the cob.\nCombine the chicken, corn, grapes, nuts, spring onions and parsley with enough dressing to bind. Season to taste.\nServe on bread with lettuce and tomato.",
+   "i": [
+    {
+     "t": "1 cooked rotisserie chicken, 1.3 kg",
+     "k": [
+      "cooked chicken"
+     ],
+     "o": false,
+     "p": 5
+    },
+    {
+     "t": "Cream, 500ml",
+     "k": [
+      "cream"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Grapes, about 12, quartered",
+     "k": [
+      "grapes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sweetcorn, 1 cob",
+     "k": [
+      "sweetcorn"
+     ],
+     "o": false
+    },
+    {
+     "t": "Pistachios or other nuts, chopped, 40g",
+     "k": [
+      "pistachios"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spring onions, 1 bunch",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley (optional)",
+     "k": [
+      "parsley"
+     ],
+     "o": true
+    },
+    {
+     "t": "Bread, 12 slices",
+     "k": [
+      "bread"
+     ],
+     "o": false
+    },
+    {
+     "t": "Lettuce",
+     "k": [
+      "lettuce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomatoes, sliced",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "chiu",
+   "n": "Chilli garlic paste (chiu chow)",
+   "t": "Sauces",
+   "s": "about 600ml",
+   "how": "Slice the chillies thinly and pound with 2 tsp salt until slightly broken down. Set aside. Mince the garlic.\nHeat 120ml of the oil in a small pan over a medium heat. Add the garlic and fry very gently at 107 to 121C for about 30 minutes, until golden. It shouldn't crisp or fry hard.\nAdd the salted chillies and fry gently for 5 to 10 minutes, watching that nothing burns.\nAdd the remaining 180ml of oil and heat it through.\nStir in the chilli flakes and sugar, then the soy sauce. Cool, taste, and add up to 1 tsp more salt.\nStore in a clean jar at the back of the fridge and always use a clean spoon. The recipe says it keeps 2 to 3 months, but homemade garlic in oil is safer used within a week or frozen in small batches.",
+   "i": [
+    {
+     "t": "15 fresh chillies",
+     "k": [
+      "red chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sichuan chilli flakes, 1 cup, about 85g",
+     "k": [
+      "sichuan chilli flakes"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 heads of garlic, peeled",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 300ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sugar, 1/2 tsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "couch",
+   "n": "Couscous chicken",
+   "t": "Chicken",
+   "s": "6",
+   "how": "Put 2 1/2 tbsp oil, 2 tbsp lemon juice, 1/2 tsp salt and 1/2 tsp pepper in a bag with the chicken. Marinate for 30 minutes at room temperature, or 1 to 3 hours in the fridge.\nBoil the stock with 1 tbsp oil, the ginger, garlic, turmeric, cinnamon, cumin and 1 tsp salt. Stir in the couscous and take off the heat.\nScatter over the raisins, cover and stand for 10 minutes. Fluff with a fork.\nAdd the cucumber, pepper, carrot, beans and lemon zest. Whisk 60ml lemon juice with 1 tbsp oil and 1 tsp salt, then toss through.\nGrill the chicken on a high heat for about 4 minutes a side, until cooked through (74C in the middle). Rest for 10 minutes.\nStir most of the coriander into the couscous. Top with the chicken, almonds, remaining coriander and lemon wedges.",
+   "i": [
+    {
+     "t": "6 chicken breasts, pounded to 1cm thick",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Couscous, 280g",
+     "k": [
+      "couscous"
+     ],
+     "o": false
+    },
+    {
+     "t": "Raisins, 75g",
+     "k": [
+      "raisins"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 cucumber, peeled, seeded and cubed",
+     "k": [
+      "cucumber"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large red pepper, cubed",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large carrot, thinly sliced",
+     "k": [
+      "carrot"
+     ],
+     "o": false
+    },
+    {
+     "t": "Green beans or sugar snaps, 100g, thinly sliced",
+     "k": [
+      "green beans",
+      "sugar snaps"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 lemons: 2 tsp zest, 90ml juice and wedges to serve",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, a large bunch, chopped",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Toasted almonds, 60g, chopped (optional)",
+     "k": [
+      "almonds"
+     ],
+     "o": true
+    },
+    {
+     "t": "2 garlic cloves, pressed",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 5 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground ginger, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground turmeric, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground cinnamon, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground cumin, 1/4 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, low salt, 480ml",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "moroc",
+   "n": "Moroccan chicken with sweet potato mash",
+   "t": "Chicken",
+   "s": "4",
+   "how": "Boil the sweet potatoes in salted water for 15 minutes, until tender.\nMix the ras el hanout with salt and pepper and rub over the chicken. Heat 1 tbsp oil in a large frying pan and brown the chicken for 3 minutes a side. Lift out.\nCook the onion and garlic in the same pan for 5 minutes, until soft. Your note suggests adding peppers here.\nAdd the stock, honey, lemon juice and olives. Return the chicken and simmer for 10 minutes, until the sauce is syrupy and the chicken is cooked through (74C).\nMash the potatoes with the other 1 tbsp oil and season.\nSlice the chicken, stir the coriander into the sauce and serve over the mash.\nWith salmon instead, your note says to cut the first cooking time by a quarter and add paprika or cayenne.",
+   "i": [
+    {
+     "t": "4 chicken breasts, skinless",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sweet potatoes, 1 kg, cubed",
+     "k": [
+      "sweet potato"
+     ],
+     "o": false
+    },
+    {
+     "t": "1/2 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Green olives, a handful",
+     "k": [
+      "olives"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, 20g, chopped",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Ras el hanout, 2 tsp, or cinnamon and cumin",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "1 onion, thinly sliced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "1 garlic clove, crushed",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 200ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Honey, 2 tsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "tso",
+   "n": "General Tso chicken",
+   "t": "Chicken",
+   "s": "about 2 (estimate)",
+   "how": "~ Your note says 1 chicken thigh, but the sauce is enough for about 300g, so I raised it. The frying time and temperature are suggestions.\nDice the chicken into 2.5cm cubes. Mix with 1 tsp salt, 1 tsp sugar, 1/3 tsp pepper, the sesame oil, egg and 6 tbsp of cornflour mixed with water. Marinate for 15 minutes.\nCoat the pieces in dry cornflour. Deep fry at 175C for 5 to 6 minutes, until crisp and cooked through (74C). Drain.\nStir fry the dried chillies, garlic and spring onion in 1 tbsp oil for 30 seconds.\nAdd the ketchup, soy, 2 tbsp sugar, vinegar, lemon juice and 240ml water. Bring to the boil.\nStir in 1 tbsp cornflour mixed with water and simmer until thick and glossy.\nToss the chicken in the sauce and serve straight away.",
+   "i": [
+    {
+     "t": "Chicken thighs, boneless, 300g",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "Dried chillies, 4 to 6",
+     "k": [
+      "dried chillies"
+     ],
+     "o": false
+    },
+    {
+     "t": "Ketchup, 3 tbsp",
+     "k": [
+      "ketchup"
+     ],
+     "o": false
+    },
+    {
+     "t": "1/2 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spring onion, 1 tbsp chopped",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 egg",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cornflour, 240g, plus 1 tbsp for the sauce",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic, 1 tsp minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sugar, 2 tbsp plus 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice vinegar, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sesame oil, 1/3 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, for deep frying",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "gumbo",
+   "n": "Gumbo-laya, chicken and prawn",
+   "t": "Chicken",
+   "s": "6 to 8",
+   "how": "Heat 2 tbsp oil in a large pot over a medium-high heat. Brown the sausage for a few minutes and lift out.\nSeason the chicken, brown for 2 to 3 minutes in the same pot and lift out.\nCook the celery, onion and pepper for 2 to 3 minutes. Add the bay, Creole seasoning, cayenne, 1/2 tsp salt and 1/2 tsp pepper.\nAdd 3 chopped garlic cloves, then the tomato puree, and cook for 1 minute.\nAdd the okra, tomatoes, stock, sausage and chicken. Simmer gently on low, uncovered, for 20 minutes.\nFor the rice, fry 2 pressed garlic cloves in 1 tbsp oil until fragrant. Stir in the rice, 1 tsp salt and 1/4 tsp pepper for 2 minutes. Add 720ml water, cover and simmer for about 20 minutes. Rest for 5 minutes and fluff.\nAdd the prawns to the stew for the last 2 minutes, until pink all through. Stir in the herbs and serve over the rice.",
+   "i": [
+    {
+     "t": "Andouille or smoked sausage, 450g, sliced",
+     "k": [
+      "smoked sausage"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 chicken breasts, in bite-size pieces",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Raw prawns, peeled, 225g",
+     "k": [
+      "prawns"
+     ],
+     "o": false
+    },
+    {
+     "t": "Okra, 225g, in 1cm slices",
+     "k": [
+      "okra"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 celery sticks, finely diced",
+     "k": [
+      "celery"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large pepper, finely diced",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chopped tomatoes, 800g (2 cans)",
+     "k": [
+      "tinned tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomato puree, 1 heaped tbsp",
+     "k": [
+      "tomato puree"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 1 tbsp chopped",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, 1 tbsp chopped",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large onion, finely diced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "5 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 3 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 bay leaves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Creole seasoning, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cayenne, 1/4 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, hot, 480ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Jasmine rice, 370g",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "honsal",
+   "n": "Honey savoury salad",
+   "t": "Salads",
+   "s": "about 2 (estimate)",
+   "how": "~ Your note is only a list of ingredients, so the amounts and steps are suggested. It also says to use sun-dried tomatoes or honey, not both.\nHeat the oven to 200C. Rub the chicken with the harissa and half the oil, and season.\nRoast for 20 to 25 minutes, until cooked through (74C). Rest for 5 minutes and slice.\nIf using halloumi, slice it and fry in a dry pan for 1 to 2 minutes a side. Crumble feta in cold.\nToss the leaves and spinach with the olives, capers and pickled onion.\nTop with the chicken and cheese, then drizzle with the honey and remaining oil.",
+   "i": [
+    {
+     "t": "Capers, 1 tbsp",
+     "k": [
+      "capers"
+     ],
+     "o": false
+    },
+    {
+     "t": "Kalamata olives, 50g",
+     "k": [
+      "olives"
+     ],
+     "o": false
+    },
+    {
+     "t": "Pickled red onion",
+     "k": [
+      "pickled onion"
+     ],
+     "o": false
+    },
+    {
+     "t": "Halloumi or feta, 100g",
+     "k": [
+      "halloumi",
+      "feta"
+     ],
+     "o": false
+    },
+    {
+     "t": "Salad leaves, 60g",
+     "k": [
+      "salad leaves"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spinach, 60g",
+     "k": [
+      "spinach"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 chicken thighs, boneless",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "Harissa paste, 1 tbsp",
+     "k": [
+      "harissa"
+     ],
+     "o": false
+    },
+    {
+     "t": "Honey, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 1 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "beet",
+   "n": "Olive and beetroot salad",
+   "t": "Salads",
+   "s": "about 2 (estimate)",
+   "how": "~ Your note names olives and beetroot but doesn't list them, so I've added them as optional. The amounts, steps and dressing are suggested.\nToast the pine nuts in a dry pan for 2 to 3 minutes, shaking often.\nDice the cucumber and beetroot and slice the tomatoes.\nShake 2 tbsp olive oil, 1 tbsp vinegar, 1/2 tsp mustard and a pinch of chilli flakes for a spicy dressing.\nToss everything except the beetroot and cheese. Add those last so the colour doesn't run.",
+   "i": [
+    {
+     "t": "Spinach, 100g",
+     "k": [
+      "spinach"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sun-dried tomatoes, 50g",
+     "k": [
+      "sun-dried tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "1/2 cucumber",
+     "k": [
+      "cucumber"
+     ],
+     "o": false
+    },
+    {
+     "t": "Cheese, 75g",
+     "k": [
+      "cheese"
+     ],
+     "o": false
+    },
+    {
+     "t": "Pine nuts, 2 tbsp, maybe",
+     "k": [
+      "pine nuts"
+     ],
+     "o": true
+    },
+    {
+     "t": "Olives, 50g (optional)",
+     "k": [
+      "olives"
+     ],
+     "o": true
+    },
+    {
+     "t": "Cooked beetroot, 200g (optional)",
+     "k": [
+      "beetroot"
+     ],
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "kpork",
+   "n": "Korean pork",
+   "t": "Pork",
+   "s": "about 4 (estimate)",
+   "how": "Trim the pork and cut on the diagonal into 1cm slices.\nWhisk the soy, 2 tbsp of the vinegar, 2 tbsp of the sugar, the garlic, ginger, 1/2 tbsp sesame oil and 2 tsp chilli sauce. Toss 120ml of it with the pork and keep the rest as a sauce.\nLeave the pork for 25 minutes at room temperature, or up to 2 hours in the fridge.\nToss the cabbage and carrot with half the spring onions, 1 tbsp vegetable oil, 1 tsp salt, and the remaining vinegar, sugar, sesame oil and chilli sauce. Leave for 15 minutes, then toss again.\nShake the marinade off the pork and throw that marinade away. Heat 2 tbsp oil in a heavy pan until shimmering.\nCook half the pork for about 2 minutes a side, until browned and just cooked through. Wipe the pan and repeat with 2 tbsp fresh oil.\nServe on the slaw with the kept-back sauce and the remaining spring onions.",
+   "i": [
+    {
+     "t": "Pork tenderloin, 570g",
+     "k": [
+      "pork tenderloin"
+     ],
+     "o": false
+    },
+    {
+     "t": "Napa cabbage, 450g, thinly sliced",
+     "k": [
+      "napa cabbage"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 carrots, grated, about 110g",
+     "k": [
+      "carrot"
+     ],
+     "o": false
+    },
+    {
+     "t": "4 spring onions, thinly sliced",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 1 1/2 tbsp minced, about 20g",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chilli sauce like sriracha, 1 tbsp",
+     "k": [
+      "chilli sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 80ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice vinegar, 60ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Light brown sugar, 3 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sesame oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 5 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "rack",
+   "n": "Rack of lamb and potatoes",
+   "t": "Lamb and beef",
+   "s": "4",
+   "how": "~ The screenshot cuts off the right edge of the method, so a few words were filled in.\nHeat the grill to high. Toast the pine nuts in a small saucepan for about 2 minutes without burning.\nAdd the sage and wine and simmer gently for 1 minute. Add the cream, season and cook on low until thick. Blend until smooth.\nIn a large frying pan, brown the garlic in 8 tbsp oil over a medium heat, then throw the garlic away. Add the rosemary leaves.\nSlice the potatoes 1cm thick and fry in the oil for about 2 minutes a side, until golden and crisp.\nToss the lamb with 2 tbsp oil, the balsamic, salt and pepper. Grill for about 2 minutes a side, or until cooked to your liking.\nStack 4 to 5 potato slices on each plate, lean 3 cutlets against them, spoon over the hot sage sauce and serve with the beans.",
+   "i": [
+    {
+     "t": "12 lamb cutlets, trimmed",
+     "k": [
+      "lamb cutlets"
+     ],
+     "o": false
+    },
+    {
+     "t": "4 large potatoes, boiled until just tender, skin on",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Pine nuts, 4 tbsp",
+     "k": [
+      "pine nuts"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh sage, 1 tbsp chopped",
+     "k": [
+      "sage"
+     ],
+     "o": false
+    },
+    {
+     "t": "Dry white wine, 2 tbsp",
+     "k": [
+      "white wine"
+     ],
+     "o": false
+    },
+    {
+     "t": "Double cream, 100ml",
+     "k": [
+      "cream"
+     ],
+     "o": false
+    },
+    {
+     "t": "Rosemary, 8 sprigs",
+     "k": [
+      "rosemary"
+     ],
+     "o": false
+    },
+    {
+     "t": "Green beans, cooked, to serve",
+     "k": [
+      "green beans"
+     ],
+     "o": false
+    },
+    {
+     "t": "Balsamic vinegar, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 10 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "1 garlic clove, sliced",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "stew",
+   "n": "Lamb stew",
+   "t": "Lamb and beef",
+   "s": "4 to 6",
+   "how": "Mix the lamb with half the garlic (crushed), the rosemary and white wine. Marinate for 2 to 3 hours in the fridge.\nDrain, throw the marinade away and pat the lamb dry. Mince the remaining garlic.\nHeat the oil in a heavy, lidded pan over a medium-high heat. Brown the lamb in batches, about 10 minutes each, salting as you go. Lift out.\nCook the onion for 5 minutes, scraping up the brown bits. Add the garlic for 1 minute.\nReturn the lamb. Add the paprika, roasted peppers, tomato, parsley, bay and red wine, plus your tinned tomatoes, puree, sun-dried tomatoes, capers, Worcestershire, balsamic and honey. Boil, then simmer uncovered for 15 minutes.\nAdd the stock, cover and simmer on low for 2 to 2 1/2 hours, stirring now and then, until very tender. Add the potatoes, carrot and parsnip for about the last 45 minutes.\nTo thicken, use your trick: crumble in a slice of bread and a little cornflour mixed with stock. Season to taste.",
+   "i": [
+    {
+     "t": "Lamb shoulder, 1.6 kg, in 5cm pieces",
+     "k": [
+      "lamb shoulder"
+     ],
+     "o": false
+    },
+    {
+     "t": "Rosemary, 1 sprig, about 1 tbsp chopped",
+     "k": [
+      "rosemary"
+     ],
+     "o": false
+    },
+    {
+     "t": "Dry white wine, 120ml",
+     "k": [
+      "white wine"
+     ],
+     "o": false
+    },
+    {
+     "t": "Red wine, 240ml",
+     "k": [
+      "red wine"
+     ],
+     "o": false
+    },
+    {
+     "t": "Roasted red peppers, 280g, in strips",
+     "k": [
+      "roasted peppers"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large tomato, chopped",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 2 tbsp chopped",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: tinned tomatoes, 400g can",
+     "k": [
+      "tinned tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: tomato puree, 1 tbsp",
+     "k": [
+      "tomato puree"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: sun-dried tomatoes",
+     "k": [
+      "sun-dried tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: capers",
+     "k": [
+      "capers"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: 2 sweet potatoes",
+     "k": [
+      "sweet potato"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: 1 large and 2 small white potatoes",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: carrot, par-boiled",
+     "k": [
+      "carrot"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: parsnip, par-boiled",
+     "k": [
+      "parsnip"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large onion, chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sweet or smoked paprika, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "1 bay leaf",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 240ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Honey",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Balsamic vinegar",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Worcestershire sauce",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Yours: cornflour, to thicken",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "las",
+   "n": "Lasagne",
+   "t": "Lamb and beef",
+   "s": "6",
+   "how": "Heat the oven to 160C. Your note says to cook the bacon and rosemary first, then add the mince.\nBrown the mince in the oil in a large ovenproof pan and lift out. Soften the onion, celery and garlic in the same pan.\nReturn the meat, stir in 2 tbsp flour, then the stock, and bring to the boil. Add the redcurrant jelly, tomato puree, thyme and Worcestershire.\nStir in the tinned tomatoes, boil again, cover and cook in the oven for 1 to 1 1/2 hours, until tender.\nFor the white sauce, melt the butter, stir in 50g flour and cook for 1 minute. Gradually whisk in the hot milk until thick. Add the mustard and parmesan and season.\nIn a 2.3 litre dish, layer a third of the meat, a third of the sauce and a layer of pasta. Repeat, then finish with the last of the meat, sauce and the cheddar.\nLeave for 6 hours so the pasta softens. Once cool, keep it in the fridge.\nBake at 200C for about 45 minutes, until golden and bubbling and the pasta is soft.",
+   "i": [
+    {
+     "t": "Beef mince, 900g",
+     "k": [
+      "beef mince"
+     ],
+     "o": false
+    },
+    {
+     "t": "4 celery sticks, diced (optional)",
+     "k": [
+      "celery"
+     ],
+     "o": true
+    },
+    {
+     "t": "Tomato puree, 3 tbsp",
+     "k": [
+      "tomato puree"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chopped tomatoes, 2 x 400g cans",
+     "k": [
+      "tinned tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Thyme, 1 tbsp chopped",
+     "k": [
+      "thyme"
+     ],
+     "o": false
+    },
+    {
+     "t": "Milk, 750ml, hot",
+     "k": [
+      "milk"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parmesan, 50g, finely grated",
+     "k": [
+      "parmesan"
+     ],
+     "o": false
+    },
+    {
+     "t": "12 lasagne sheets",
+     "k": [
+      "lasagne sheets"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mature cheddar, 75g, grated",
+     "k": [
+      "cheddar"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: bacon bits",
+     "k": [
+      "bacon"
+     ],
+     "o": false,
+     "p": 1
+    },
+    {
+     "t": "Yours: rosemary",
+     "k": [
+      "rosemary"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: salad, to serve",
+     "k": [
+      "salad leaves"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 onions, roughly chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves, crushed",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Beef stock, 150ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Plain flour, 2 tbsp for the ragu plus 50g for the sauce",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Butter, 50g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dijon mustard, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Redcurrant jelly, 1 tbsp, or 1 tsp caster sugar",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Yours: Worcestershire sauce",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "lrose",
+   "n": "Lemon-rosemary-garlic chicken and potatoes",
+   "t": "Chicken",
+   "s": "about 6 (estimate)",
+   "how": "~ The original uses 4 thighs (about 1.1 kg) and 6 drumsticks (about 700g). All thighs or all drumsticks works too. For 3 people, halve everything but keep the same oven time.\nHeat the oven to 230C. Mix 80ml of the oil with the lemon juice, capers, sliced lemons, garlic, rosemary, 2 tsp salt and 1 tsp pepper.\nPut a large roasting tin on the hob over a medium-high heat with the other 3 tbsp oil. Season the chicken and add it skin side down, with the potatoes around it.\nCook for 9 to 10 minutes, until the skin is browned. Turn the chicken over.\nPour the lemon mixture over the chicken.\nRoast for 45 to 50 minutes, until the chicken is done (74C at the thickest part) and the potatoes are tender.\nServe with the pan sauce and bread to mop it up.",
+   "i": [
+    {
+     "t": "Chicken thighs and drumsticks, bone in, 1.8 kg",
+     "k": [
+      "chicken thighs",
+      "chicken legs"
+     ],
+     "o": false,
+     "p": 6
+    },
+    {
+     "t": "Small red potatoes, 900g",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 to 4 lemons: 2 sliced, plus 60ml juice",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Capers, 100g jar, drained",
+     "k": [
+      "capers"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh rosemary leaves, 3 tbsp",
+     "k": [
+      "rosemary"
+     ],
+     "o": false
+    },
+    {
+     "t": "Crusty French bread, to serve",
+     "k": [
+      "bread"
+     ],
+     "o": false
+    },
+    {
+     "t": "10 garlic cloves, smashed",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 125ml",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "lbas",
+   "n": "One-pot lemon-basil chicken and potatoes",
+   "t": "Chicken",
+   "s": "3 to 4",
+   "how": "Heat the oven to 200C. Pat the chicken dry and season all over.\nHeat the oil in a wide ovenproof pan over a medium-high heat. Cook the chicken skin side down, without moving it, for 5 to 6 minutes until deep golden. Flip for 2 to 3 minutes, then lift out.\nCook the onion over a medium heat for 5 to 6 minutes. Melt in the butter, add the potatoes, season and cook for 8 to 12 minutes, until they colour. Add the chilli flakes.\nAdd the garlic for 1 minute, then the tomatoes for 3 minutes.\nPour in the stock and bring to the boil. Sit the chicken on top, skin side up, and bake for 20 to 30 minutes, until it reaches 74C and the potatoes are tender.\nLift out the chicken. Boil the sauce with the basil, lemon juice and vinegar for 3 to 4 minutes to reduce. Season and serve.",
+   "i": [
+    {
+     "t": "4 chicken thighs, bone in, skin on",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yellow potatoes, 680g, cubed",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "1/2 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Roma tomatoes, 450g, quartered",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Basil, 15g, thinly sliced",
+     "k": [
+      "basil"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion, thinly sliced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Butter, 2 to 3 tbsp (optional)",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Chilli flakes, 1/2 tsp (optional)",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 240ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vinegar, 1 tsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "orzo",
+   "n": "Lemony chicken orzo soup",
+   "t": "Chicken",
+   "s": "4",
+   "how": "Heat the oil in a large pot over a medium-high heat. Cook the onion, pepper and fennel for 6 to 8 minutes, until starting to soften. Add the garlic for 1 minute and season.\nMince the white parts of the spring onions with the rosemary, thyme and parsley.\nMelt the butter into the pot, add the herb mix and cook for 1 minute.\nAdd the diced breast and cook for 3 minutes. Lay the thighs on top and season.\nAdd 1.9 litres of water and bring to the boil. Simmer uncovered for 45 minutes, skimming off any foam.\nLift out the thighs, throw away the skin and bones, shred the meat and return it. Bring back to the boil.\nAdd the orzo and cook for 10 minutes, stirring so it doesn't stick.\nStir in the green spring onion and lemon juice. Season and serve with the fennel fronds.",
+   "i": [
+    {
+     "t": "Chicken breast, 450g, in bite-size cubes",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chicken thighs, bone in, 450g",
+     "k": [
+      "chicken thighs"
+     ],
+     "o": false,
+     "p": 2
+    },
+    {
+     "t": "Orzo, 225g",
+     "k": [
+      "orzo"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 fennel bulb, thinly sliced, fronds kept",
+     "k": [
+      "fennel"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, diced",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 spring onions, white and green parts separated",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 15g, minced",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 onion, diced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Butter, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried rosemary, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried thyme, 2 tsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "mong",
+   "n": "Mongolian beef",
+   "t": "Lamb and beef",
+   "s": "4 to 6",
+   "how": "Slice the beef 3mm thin across the grain, then into 5cm lengths. It's easiest when part-frozen.\nToss with 1 tbsp of the soy, then 30g of the cornflour. Leave for 30 to 60 minutes at room temperature, or skip the rest if you're short of time.\nWhisk the remaining soy and cornflour with 120ml water, the sugar, sweet chilli, mirin, hoisin, sriracha, 1 tsp salt and 1/4 tsp pepper.\nHeat 1 tbsp oil in a large pan over a high heat until very hot. Cook the beef for 1 minute without stirring, then stir for 1 to 2 minutes, until almost done. Lift out. Use two batches if the pan is small.\nAdd 1 tbsp oil and fry the broccoli for 30 seconds. Add 3 tbsp water, cover and steam on medium for 2 minutes.\nPush it aside, add 1 tsp oil and cook the pepper, spring onions, garlic and ginger for 1 minute.\nReturn the beef, stir in the sauce and cook for 1 to 2 minutes, stirring, until thick. Serve with rice and spring onion.",
+   "i": [
+    {
+     "t": "Flank steak, 450g",
+     "k": [
+      "beef steak"
+     ],
+     "o": false
+    },
+    {
+     "t": "Broccoli florets, 250g",
+     "k": [
+      "broccoli"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, thinly sliced",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 spring onions, plus extra to serve",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 1 tbsp grated, about 15g",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sweet chilli sauce, 60ml",
+     "k": [
+      "sweet chilli sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mirin or dry sherry, 2 tbsp",
+     "k": [
+      "mirin"
+     ],
+     "o": false
+    },
+    {
+     "t": "Hoisin sauce, 1 tbsp",
+     "k": [
+      "hoisin"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sriracha, 1 to 2 tsp",
+     "k": [
+      "chilli sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, low salt, 135ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Brown sugar, 65g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cornflour, 35g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 1/2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice, to serve",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "pak",
+   "n": "Pakistani-style potato and spinach curry",
+   "t": "Veggie",
+   "s": "4",
+   "how": "Heat the oil in a large, deep pan over a medium heat until very hot. Add the mustard and cumin seeds and let them crackle for up to 1 minute.\nCook the onion for 8 minutes, until soft and golden. Add the garlic, ginger and fresh chillies for about 3 minutes.\nStir in the tomatoes, ground spices and 2 tsp fine salt. Cook for about 5 minutes, until the oil separates.\nAdd the potatoes, spinach and 200ml boiling water. Cover and cook for 15 minutes, stirring every 5 minutes.\nTake off the lid and cook for 15 to 20 minutes, until the liquid has gone and the potatoes are tender.\nStir in the lemon juice, taste and serve with rice.",
+   "i": [
+    {
+     "t": "Maris Piper potatoes, 450g, in 1.5cm slices",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Frozen whole leaf spinach, 1 kg, defrosted",
+     "k": [
+      "spinach"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomatoes, 200g, chopped, or half a tin",
+     "k": [
+      "tomatoes",
+      "tinned tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 3cm piece, grated",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 to 2 green chillies, finely chopped",
+     "k": [
+      "green chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon, for 2 to 3 tsp juice",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 onions, finely chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, minced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rapeseed oil, 120ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Black mustard seeds, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cumin seeds, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground cumin, 1 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground coriander, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground turmeric, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Kashmiri chilli, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Basmati rice, to serve",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "pump",
+   "n": "Pumpkin and chickpea curry",
+   "t": "Veggie",
+   "s": "4",
+   "how": "Heat the oil in a wide pan. Gently fry the curry paste with the onions, lemongrass, cardamom and mustard seeds for 2 to 3 minutes, until fragrant.\nStir in the pumpkin to coat, then add the stock and coconut milk.\nBring to a simmer, add the chickpeas and cook for about 10 minutes, until the pumpkin is tender. It can be cooled and frozen for up to 1 month at this point.\nSqueeze in the juice of 1 lime. Tear over the mint and serve with lime wedges and warm naan.",
+   "i": [
+    {
+     "t": "Pumpkin or squash, 1 kg, peeled and in chunks",
+     "k": [
+      "squash"
+     ],
+     "o": false
+    },
+    {
+     "t": "Thai yellow curry paste, 3 tbsp",
+     "k": [
+      "yellow curry paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 large lemongrass stalks, bashed",
+     "k": [
+      "lemongrass"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coconut milk, 400ml can",
+     "k": [
+      "coconut milk"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chickpeas, 400g can, drained",
+     "k": [
+      "chickpeas"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 limes",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mint leaves, a large handful",
+     "k": [
+      "mint"
+     ],
+     "o": false
+    },
+    {
+     "t": "Naan, to serve",
+     "k": [
+      "naan"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 onions, finely chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sunflower oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 cardamom pods",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Mustard seeds, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable stock, 250ml",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "veg",
+   "n": "Veggie curry",
+   "t": "Veggie",
+   "s": "8",
+   "how": "Heat the oven to 200C, or 180C fan. Toss the potato, squash and aubergine with 2 tbsp curry paste and 2 tbsp oil in a large roasting tin. Season and roast for 30 minutes.\nFry the onions in the remaining oil until soft and golden, adding a splash of water if they dry out.\nStir in the remaining curry paste and cook for 3 minutes. Add the passata, coconut milk and 100ml water and simmer for a few minutes.\nTip in the roast veg, peppers and courgettes. Simmer for 10 to 15 minutes, until tender.\nScatter with coriander and serve with rice or naan.",
+   "i": [
+    {
+     "t": "1 small butternut squash, peeled and diced",
+     "k": [
+      "squash"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 large potato, diced",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 aubergine, diced",
+     "k": [
+      "aubergine"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tikka masala paste, 6 tbsp",
+     "k": [
+      "tikka paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "Passata, 680g jar",
+     "k": [
+      "passata"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coconut milk, 400g can",
+     "k": [
+      "coconut milk"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 red peppers, sliced",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 courgettes, diced",
+     "k": [
+      "courgette"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, a few sprigs",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Rice or naan, to serve",
+     "k": [
+      "rice",
+      "naan"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 onions, sliced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 3 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "lentil",
+   "n": "Slow cooker lentil and vegetable soup",
+   "t": "Veggie",
+   "s": "6 to 8",
+   "how": "Rinse the lentils. Put everything in the slow cooker with 1 tsp salt and pour in the stock.\nCook on low for 8 hours, which works best, or high for 5 hours. Stir a few times.\nFor a thinner soup, add another 240 to 480ml of stock.\nServe with sour cream and crusty bread if you like.",
+   "i": [
+    {
+     "t": "Red lentils, 285g",
+     "k": [
+      "red lentils"
+     ],
+     "o": false
+    },
+    {
+     "t": "4 large carrots, chopped",
+     "k": [
+      "carrot"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, chopped",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 celery sticks, chopped",
+     "k": [
+      "celery"
+     ],
+     "o": false
+    },
+    {
+     "t": "Kale, 1/2 bunch, about 4 leaves, stems removed",
+     "k": [
+      "kale"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 potatoes, peeled and chopped",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 jalapeno, chopped (optional)",
+     "k": [
+      "jalapeno"
+     ],
+     "o": true
+    },
+    {
+     "t": "1/2 onion, chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "2 garlic cloves, pressed",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Paprika, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried oregano, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic salt, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried parsley, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cayenne, 1/4 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable stock, 1.5 litres",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "honp",
+   "n": "Slow-roasted honey glazed pork",
+   "t": "Pork",
+   "s": "about 4 to 6 (estimate)",
+   "how": "Heat the oven to 135C. Mix 240ml of the soy with the white sugar, garlic and spring onions.\nScore the pork skin in a criss-cross down to the meat. Coat in the marinade and leave for 1 hour.\nToss the potatoes and asparagus with the oil, salt and pepper on a baking tray. Sit the pork in the middle.\nBake for 1 to 1 1/2 hours, depending on weight. Check the middle has reached at least 70C before glazing, and take the asparagus out early if it's done.\nTurn the oven up to 260C, or as hot as yours goes. Stir the brown sugar, honey and remaining 2 tbsp soy until smooth.\nSpoon the glaze over the pork and bake for 20 minutes, until dark, sticky and crisp. Watch that it doesn't burn.\nCut into 1cm slices and serve with the veg and pan juices.",
+   "i": [
+    {
+     "t": "Pork shoulder, boneless, skin on, 1.1 kg",
+     "k": [
+      "pork shoulder"
+     ],
+     "o": false
+    },
+    {
+     "t": "Asparagus, 1 bunch, halved",
+     "k": [
+      "asparagus"
+     ],
+     "o": false
+    },
+    {
+     "t": "6 potatoes, diced",
+     "k": [
+      "potatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spring onions, 25g chopped",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 270ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Garlic, 3 tbsp chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sugar, 50g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Brown sugar, 200g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Honey, 120ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "fcous",
+   "n": "Steamed fish with couscous parcels",
+   "t": "Fish",
+   "s": "4",
+   "how": "Heat the oven to 200C. Put the couscous, spring onions, zest of 1 lemon and cumin in a large heatproof bowl.\nBring 400ml water to the boil with the saffron. Pour over, cover tightly and leave for 5 minutes.\nFluff in the parsley, coriander and tomatoes. Season well.\nTear off 4 sheets of foil or baking paper, about 45cm long, and brush with oil. Put a quarter of the couscous on each, then a fillet, a drizzle of oil and a slice of lemon. Season.\nSeal the edges well but leave some air inside. You can chill them for a few hours at this point.\nBake on a large tray for about 15 minutes, until the fish is opaque and flakes. Serve with lemon wedges.",
+   "i": [
+    {
+     "t": "4 thick white fish fillets, like cod",
+     "k": [
+      "white fish"
+     ],
+     "o": false
+    },
+    {
+     "t": "Couscous, 200g",
+     "k": [
+      "couscous"
+     ],
+     "o": false
+    },
+    {
+     "t": "6 spring onions, thinly sliced",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 lemons",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 2 tbsp chopped",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, 2 tbsp chopped",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Cherry tomatoes, 18 to 20, halved",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Ground cumin, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Saffron, a pinch (optional)",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Olive oil, 2 tbsp",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "teri",
+   "n": "Teriyaki salmon",
+   "t": "Fish",
+   "s": "2",
+   "how": "Cut the salmon into bite-size cubes.\nMix the soy, lemon juice, ginger, chilli and garlic with a pinch of salt. Add the salmon, cover and marinate for 15 to 30 minutes in the fridge.\nLift the salmon out. Heat a little oil in a large pan. For your version, fry the onion, mushrooms and pepper for about 5 minutes first.\nPour in the marinade with the honey and sesame seeds. Let it bubble until it thickens.\nAdd the salmon and cook for about 2 minutes a side, until it flakes.\nTop with sesame seeds, spring onion and chilli, and serve with rice.",
+   "i": [
+    {
+     "t": "2 salmon fillets",
+     "k": [
+      "salmon"
+     ],
+     "o": false
+    },
+    {
+     "t": "1/2 lemon, juiced",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 25g",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red chilli, plus extra to serve",
+     "k": [
+      "red chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sesame seeds, a handful",
+     "k": [
+      "sesame seeds"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spring onion, to serve",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: mushrooms",
+     "k": [
+      "mushrooms"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: pepper",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 100ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "4 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Honey, 50g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Yours: onion",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice, to serve",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "pnut",
+   "n": "Thai peanut curry",
+   "t": "Pork",
+   "s": "about 4 (estimate)",
+   "how": "Heat the oil in a large saucepan. Cook the spring onions and chopped coriander stalks for 1 minute. Add the pork and cook for 5 minutes, until starting to brown.\nStir in the curry paste and peanut butter for 30 seconds.\nAdd the sugar, soy, coconut milk and half a can of water. Mix, cover and simmer for 15 minutes, stirring now and then.\nTake off the lid, add the baby corn and turn up the heat. Bubble for 3 minutes, until the corn is cooked and the sauce has thickened a little.\nStir in the lime juice, plus your rice wine, fish sauce and sesame oil to taste. It can be frozen for up to 2 months.\nScatter with the coriander leaves and serve with rice.",
+   "i": [
+    {
+     "t": "Pork tenderloin, 400g, sliced",
+     "k": [
+      "pork tenderloin"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spring onions, 1 bunch, sliced",
+     "k": [
+      "spring onions"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, small bunch, stalks and leaves separated",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Thai red curry paste, 4 tbsp",
+     "k": [
+      "red curry paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "Peanut butter, 4 tbsp",
+     "k": [
+      "peanut butter"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coconut milk, 400ml can",
+     "k": [
+      "coconut milk"
+     ],
+     "o": false
+    },
+    {
+     "t": "Baby corn, 175g",
+     "k": [
+      "baby corn"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lime, juiced",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: rice wine",
+     "k": [
+      "mirin"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: fish sauce",
+     "k": [
+      "fish sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Brown sugar, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Yours: sesame oil",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Jasmine rice, to serve",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "tprawn",
+   "n": "Thai prawn fried rice",
+   "t": "Fish",
+   "s": "4 (estimate)",
+   "how": "~ Check whether your prawns are raw or already cooked. If you use leftover rice, it should have been chilled quickly and be no more than a day old.\nHeat the oil in a large wok over a medium heat. Pour in the egg and tilt to make a thin omelette. Cook for about 1 minute, roll up and slice into ribbons.\nFry your ginger briefly, then heat the curry paste with 1 tbsp water. Add the rice and stir until coated and steaming hot.\nAdd the prawns and beans and heat through. Raw prawns need 3 to 4 minutes, until pink all through.\nStir in the lime juice, fish sauce, egg ribbons and a little sesame oil.\nServe with lime wedges, cucumber, chilli and coriander.",
+   "i": [
+    {
+     "t": "Frozen peeled prawns, 300g, defrosted",
+     "k": [
+      "prawns"
+     ],
+     "o": false
+    },
+    {
+     "t": "Thai red curry paste, 1 to 2 tbsp",
+     "k": [
+      "red curry paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "Frozen green beans, 175g, defrosted",
+     "k": [
+      "green beans"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lime, juiced, plus wedges",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fish sauce, 1 tbsp",
+     "k": [
+      "fish sauce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Cucumber, shredded (optional)",
+     "k": [
+      "cucumber"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 red chilli, sliced",
+     "k": [
+      "red chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander leaves (optional)",
+     "k": [
+      "coriander"
+     ],
+     "o": true
+    },
+    {
+     "t": "Yours: ginger",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 eggs, beaten",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cooked rice, 800g, from 275g raw",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Yours: sesame oil",
+     "k": null,
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "tuna",
+   "n": "Tuna salad sandwich",
+   "t": "Sandwiches",
+   "s": "1 sandwich per 85g tuna",
+   "how": "~ Your note says to mix to taste. Apart from the tuna, the amounts are a starting point.\nDrain the tuna well.\nMix it with the mayonnaise, relish, shallot, celery and garlic powder. Season and adjust until you like it.\nIf you use cucumber, keep the mix a little stiff, because it lets out water in the fridge.\nPile onto bread with lettuce and tomato.",
+   "i": [
+    {
+     "t": "Mayonnaise, about 1 1/2 tbsp",
+     "k": [
+      "mayonnaise"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sweet pickle relish, 1 tsp",
+     "k": [
+      "pickle relish"
+     ],
+     "o": false
+    },
+    {
+     "t": "Shallot, 1 tbsp chopped",
+     "k": [
+      "shallots"
+     ],
+     "o": false
+    },
+    {
+     "t": "Celery or cucumber, 2 tbsp chopped",
+     "k": [
+      "celery",
+      "cucumber"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 slices of bread",
+     "k": [
+      "bread"
+     ],
+     "o": false
+    },
+    {
+     "t": "Lettuce",
+     "k": [
+      "lettuce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomato, sliced",
+     "k": [
+      "tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Garlic powder, a pinch",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Tuna, 85g drained per sandwich",
+     "k": [
+      "tuna"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mustard",
+     "k": null,
+     "o": true
+    }
+   ],
+   "was": [
+    "Egg salad sandwich"
+   ]
+  },
+  {
+   "id": "harc",
+   "n": "Harissa couscous salad",
+   "t": "Chicken",
+   "s": "4",
+   "how": "~ Your ingredients say halloumi, but the method crumbles in feta and uses almonds. Fry halloumi for 1 to 2 minutes a side first.\nHeat the oven to 220C. Toast the cumin and coriander seeds in a dry pan until fragrant.\nBlitz the seeds with the harissa, 2 tbsp oil, the lemon zest and 1 tbsp lemon juice to a paste. Season.\nCut 1 onion into chunks and toss with the pepper, aubergine and half the paste. Roast for 30 minutes.\nMix 2 tbsp oil, the crumbled stock cube and a pinch of salt in a heatproof bowl. Stir in the couscous and spinach, pour over 225ml boiling water, cover and leave for 5 minutes.\nFinely slice the other onion, chop the herbs and quarter the olives. Toss into the couscous with the almonds and sun-dried tomatoes.\nSeason with the rest of the lemon juice, then add the roast veg, cheese and salad leaves.\nTear in the chicken and drizzle with the last 1 tbsp oil.",
+   "i": [
+    {
+     "t": "2 cooked chicken breasts",
+     "k": [
+      "chicken breast"
+     ],
+     "o": false
+    },
+    {
+     "t": "Harissa paste, 2 tbsp",
+     "k": [
+      "harissa"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 aubergine, in 1cm cubes",
+     "k": [
+      "aubergine"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 red pepper, in large dice",
+     "k": [
+      "red pepper"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, 1 bunch",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Parsley, 1 bunch",
+     "k": [
+      "parsley"
+     ],
+     "o": false
+    },
+    {
+     "t": "Salad leaves, 100g",
+     "k": [
+      "salad leaves"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 red onions",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Cumin seeds, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Coriander seeds, 2 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock cube, 1/2",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Couscous, 150g",
+     "k": [
+      "couscous"
+     ],
+     "o": false
+    },
+    {
+     "t": "Spinach, 100g",
+     "k": [
+      "spinach"
+     ],
+     "o": true
+    },
+    {
+     "t": "Olives, 50g",
+     "k": [
+      "olives"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sun-dried tomatoes, 50g",
+     "k": [
+      "sun-dried tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Halloumi or feta, about 100g",
+     "k": [
+      "halloumi",
+      "feta"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mint, 6 sprigs",
+     "k": [
+      "mint"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 pomegranate",
+     "k": [
+      "pomegranate"
+     ],
+     "o": true
+    },
+    {
+     "t": "Pistachios, 50g",
+     "k": [
+      "pistachios"
+     ],
+     "o": true
+    },
+    {
+     "t": "Yoghurt, 50g",
+     "k": [
+      "yoghurt"
+     ],
+     "o": true
+    }
+   ],
+   "was": [
+    "Harissa quinoa salad"
+   ]
+  },
+  {
+   "id": "bass",
+   "n": "Thai sea bass and rice",
+   "t": "Fish",
+   "s": "4",
+   "how": "Heat the oven to 200C. Blitz the coriander stalks, half the leaves, the ginger, garlic, 2 seeded chillies, sesame oil, soy, zest and juice of 2 limes and the coconut milk to a loose paste.\nBoil the rice in salted water until just undercooked, about 8 minutes. Drain.\nTip the rice into a high-sided roasting tray, mix in the paste and shake it level.\nLay the fish on top, scatter over the sugar snaps and cover tightly with foil.\nBake for about 15 minutes, until the fish flakes easily.\nSprinkle with the spring onions, remaining sliced chilli and coriander leaves. Serve with lime wedges.",
+   "i": [
+    {
+     "t": "2 sea bass fillets, 170g each",
+     "k": [
+      "sea bass"
+     ],
+     "o": false
+    },
+    {
+     "t": "Fresh ginger, 2 thumb-size pieces",
+     "k": [
+      "ginger"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 to 4 red chillies",
+     "k": [
+      "red chilli"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 limes",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 garlic cloves",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Soy sauce, 6 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sesame oil, 2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Jasmine rice, 400g",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Coriander, 2 large bunches",
+     "k": [
+      "coriander"
+     ],
+     "o": true
+    },
+    {
+     "t": "Coconut milk, 400ml can",
+     "k": [
+      "coconut milk"
+     ],
+     "o": true
+    },
+    {
+     "t": "Sugar snaps or mangetout, a handful",
+     "k": [
+      "sugar snaps"
+     ],
+     "o": true
+    },
+    {
+     "t": "Spring onions, 1 bunch, finely sliced",
+     "k": [
+      "spring onions"
+     ],
+     "o": true
+    },
+    {
+     "t": "3 baby pak choi, quartered",
+     "k": [
+      "pak choi"
+     ],
+     "o": false
+    },
+    {
+     "t": "Yours: roasted red pepper",
+     "k": [
+      "red pepper"
+     ],
+     "o": true
+    },
+    {
+     "t": "Yours: baby tomatoes",
+     "k": [
+      "tomatoes"
+     ],
+     "o": true
+    }
+   ],
+   "was": [
+    "Thai fish foil parcels"
+   ],
+   "ed": 1
+  },
+  {
+   "id": "mex",
+   "n": "Mexican stew",
+   "t": "Chicken",
+   "s": "8",
+   "how": "Heat the oil in a Dutch oven or hob-safe slow cooker pot. Cook the onion, carrot and celery over a medium heat for 8 minutes, stirring.\nAdd the garlic and dried chillies and cook for 2 minutes.\nAdd everything else except the sweetcorn, beans, spinach, lime, coriander, sour cream and rice. Mix well and season. You can hold the pepper back for the last hour.\nCover and cook on low for 3 to 4 hours. Stir about every hour and top up with boiling water if it looks dry.\nWhen the meat pulls apart easily, lift it out and shred it.\nAdd the spinach, sweetcorn and beans to the pot for 10 minutes. Return the meat and heat through while the rice cooks.\nServe with the coriander, lime wedges and sour cream.",
+   "i": [
+    {
+     "t": "Chicken thighs or pork shoulder, 800g",
+     "k": [
+      "pork shoulder",
+      "chicken thighs"
+     ],
+     "o": false
+    },
+    {
+     "t": "3 arbol chillies",
+     "k": [
+      "arbol chillies"
+     ],
+     "o": false
+    },
+    {
+     "t": "Chipotle paste, 3 tsp",
+     "k": [
+      "chipotle paste"
+     ],
+     "o": false
+    },
+    {
+     "t": "Black or mixed beans, 400g can, drained",
+     "k": [
+      "black beans"
+     ],
+     "o": false
+    },
+    {
+     "t": "Liquid smoke, 20ml",
+     "k": [
+      "liquid smoke"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lime, in wedges",
+     "k": [
+      "lime"
+     ],
+     "o": false
+    },
+    {
+     "t": "Coriander, a handful",
+     "k": [
+      "coriander"
+     ],
+     "o": false
+    },
+    {
+     "t": "Sour cream",
+     "k": [
+      "sour cream"
+     ],
+     "o": false
+    },
+    {
+     "t": "2 red onions, roughly chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, chopped",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Vegetable oil, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sugar, 4 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried oregano, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Mixed herbs, 1 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Ground cumin, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Smoked paprika, 1 tbsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Chicken stock, 250ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Worcestershire sauce, a few heavy dashes",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Rice, to serve",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Sweetcorn, 200g can, drained",
+     "k": [
+      "sweetcorn"
+     ],
+     "o": true
+    },
+    {
+     "t": "Spinach, a handful",
+     "k": [
+      "spinach"
+     ],
+     "o": true
+    },
+    {
+     "t": "Tomato puree, 1 tbsp",
+     "k": [
+      "tomato puree"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 ancho chilli",
+     "k": [
+      "ancho chilli"
+     ],
+     "o": true
+    },
+    {
+     "t": "Chopped tomatoes, 400g can",
+     "k": [
+      "tinned tomatoes"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 pepper",
+     "k": [
+      "red pepper"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 carrot",
+     "k": [
+      "carrot"
+     ],
+     "o": true
+    },
+    {
+     "t": "2 celery sticks",
+     "k": [
+      "celery"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 large oranges, juiced, about 180ml",
+     "k": [
+      "orange"
+     ],
+     "o": true
+    },
+    {
+     "t": "Tortillas",
+     "k": [
+      "tortillas"
+     ],
+     "o": true
+    },
+    {
+     "t": "Pickled red onion or radish",
+     "k": [
+      "pickled onion"
+     ],
+     "o": true
+    },
+    {
+     "t": "Pico de gallo",
+     "k": [
+      "pico de gallo"
+     ],
+     "o": true
+    },
+    {
+     "t": "2 bay leaves",
+     "k": null,
+     "o": true
+    }
+   ],
+   "was": [
+    "Carnitas tacos"
+   ],
+   "ed": 1
+  },
+  {
+   "id": "pita",
+   "n": "Shawarma Pitta pizza",
+   "t": "Chicken",
+   "s": "1",
+   "how": "~ Your note had no method, so these steps are suggested.\nHeat the oven to 220C with a baking tray inside.\nRub the chicken with the mayonnaise, garlic powder, za'atar, lemon zest, oregano and salt. Fry over a medium-high heat for 5 to 6 minutes a side, until cooked through (74C). Slice.\nSoften the pepper in the same pan for 3 minutes.\nSpread the pitta with hummus or yoghurt. Top with the mozzarella, chicken and pepper.\nBake on the hot tray for 6 to 8 minutes, until the cheese melts and the edges crisp.\nFinish with the lettuce, tomato and pickled onions.",
+   "i": [
+    {
+     "t": "1 large Lebanese-style pitta",
+     "k": [
+      "pitta"
+     ],
+     "o": false
+    },
+    {
+     "t": "Red pepper hummus or Greek yoghurt, 4 tbsp",
+     "k": [
+      "yoghurt",
+      "red pepper hummus"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 shawarma spiced chicken",
+     "k": [
+      "shawarma spiced chicken"
+     ],
+     "o": false
+    },
+    {
+     "t": "1 lemon, zest only",
+     "k": [
+      "lemon"
+     ],
+     "o": false
+    },
+    {
+     "t": "Lettuce, shredded",
+     "k": [
+      "lettuce"
+     ],
+     "o": false
+    },
+    {
+     "t": "Tomato, diced, or sun-dried tomatoes",
+     "k": [
+      "tomatoes",
+      "sun-dried tomatoes"
+     ],
+     "o": false
+    },
+    {
+     "t": "Mayonnaise, 7g, maybe",
+     "k": [
+      "mayonnaise"
+     ],
+     "o": true
+    },
+    {
+     "t": "Garlic powder, a pinch",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Za'atar, 1/2 tsp",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Dried oregano, a pinch",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Mozzarella, 75g, grated",
+     "k": [
+      "mozzarella"
+     ],
+     "o": true
+    },
+    {
+     "t": "1/2 red pepper, sliced",
+     "k": [
+      "red pepper"
+     ],
+     "o": true
+    },
+    {
+     "t": "Pickled onions",
+     "k": [
+      "pickled onion"
+     ],
+     "o": true
+    },
+    {
+     "t": "Cucumber, chopped",
+     "k": [
+      "cucumber"
+     ],
+     "o": true
+    },
+    {
+     "t": "1 large onion, sliced",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "6 garlic cloves, grated",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Olive oil, 120ml",
+     "k": null,
+     "o": false
+    },
+    {
+     "t": "Paprika, 2 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Ground cumin, 2 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Ground coriander, 1 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Sumac, 1 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Ground cinnamon, 1/2 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Cayenne, 1/2 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Ground turmeric, 1/4 tsp",
+     "k": null,
+     "o": true
+    },
+    {
+     "t": "Ground cardamom, 1/4 tsp",
+     "k": null,
+     "o": true
+    }
+   ],
+   "was": [
+    "Shawarma kebab"
+   ],
+   "ed": 1
+  }
+ ],
+ "stock": {
+  "sichuan chilli flakes": {
+   "v": 2
+  },
+  "soy sauce": {
+   "v": 2
+  },
+  "paprika": {
+   "v": 2
+  },
+  "cumin": {
+   "v": 2
+  },
+  "oregano": {
+   "v": 2
+  },
+  "harissa powder": {
+   "v": 2
+  },
+  "ras el hanout": {
+   "v": 2
+  },
+  "cardamom": {
+   "v": 2
+  },
+  "sichuan peppercorns": {
+   "v": 2
+  },
+  "salt": {
+   "v": 2
+  },
+  "black pepper": {
+   "v": 2
+  },
+  "vegetable oil": {
+   "v": 2
+  },
+  "olive oil": {
+   "v": 2
+  },
+  "white wine vinegar": {
+   "v": 2
+  },
+  "gochujang": {
+   "v": 2
+  },
+  "gochugaru": {
+   "v": 2
+  },
+  "white miso": {
+   "v": 2
+  },
+  "balsamic vinegar": {
+   "v": 2
+  },
+  "pomegranate molasses": {
+   "v": 2
+  },
+  "dried thyme": {
+   "v": 2
+  },
+  "dried rosemary": {
+   "v": 2
+  },
+  "rice noodles": {
+   "v": 2
+  },
+  "pasta shapes": {
+   "v": 2
+  },
+  "lasagne sheets": {
+   "v": 2
+  },
+  "tinned tomatoes": {
+   "v": 3
+  },
+  "baked beans": {
+   "v": 2
+  },
+  "fennel": {
+   "v": 2
+  },
+  "garlic": {
+   "v": 2
+  },
+  "ginger": {
+   "v": 2
+  },
+  "onions": {
+   "v": 2
+  },
+  "red pepper": {
+   "v": 2
+  },
+  "rosemary": {
+   "v": 2
+  },
+  "thyme": {
+   "v": 2
+  },
+  "bacon": {
+   "v": 1
+  },
+  "beef mince": {
+   "v": 1
+  },
+  "lamb shoulder": {
+   "v": 1
+  },
+  "pork mince": {
+   "v": 1
+  },
+  "pork shoulder": {
+   "v": 7,
+   "l": "fre"
+  },
+  "butter": {
+   "v": 2
+  },
+  "parmesan": {
+   "v": 2
+  },
+  "beer": {
+   "v": 2
+  },
+  "black beans": {
+   "v": 1
+  },
+  "brown sugar": {
+   "v": 2
+  },
+  "capers": {
+   "v": 2
+  },
+  "chicken stock": {
+   "v": 2
+  },
+  "chickpeas": {
+   "v": 2
+  },
+  "chipotle paste": {
+   "v": 2
+  },
+  "coconut milk": {
+   "v": 1
+  },
+  "cornflour": {
+   "v": 2
+  },
+  "couscous": {
+   "v": 2
+  },
+  "fish sauce": {
+   "v": 2
+  },
+  "harissa": {
+   "v": 2
+  },
+  "honey": {
+   "v": 2
+  },
+  "ketchup": {
+   "v": 2
+  },
+  "mustard": {
+   "v": 2
+  },
+  "passata": {
+   "v": 1
+  },
+  "plain flour": {
+   "v": 2
+  },
+  "red curry paste": {
+   "v": 2
+  },
+  "red lentils": {
+   "v": 2
+  },
+  "rice": {
+   "v": 2
+  },
+  "sesame oil": {
+   "v": 2
+  },
+  "sesame seeds": {
+   "v": 2
+  },
+  "sugar": {
+   "v": 2
+  },
+  "sun-dried tomatoes": {
+   "v": 2
+  },
+  "tomato puree": {
+   "v": 2
+  },
+  "tuna": {
+   "v": 1
+  },
+  "ancho chilli": {
+   "v": 2
+  },
+  "arbol chillies": {
+   "v": 2
+  },
+  "bay leaves": {
+   "v": 2
+  },
+  "worcestershire sauce": {
+   "v": 2
+  },
+  "chilli powder": {
+   "v": 2
+  },
+  "coriander seeds": {
+   "v": 2
+  },
+  "cumin seeds": {
+   "v": 2
+  },
+  "garlic powder": {
+   "v": 2
+  },
+  "ground coriander": {
+   "v": 2
+  },
+  "mustard seeds": {
+   "v": 2
+  },
+  "onion powder": {
+   "v": 2
+  },
+  "sumac": {
+   "v": 2
+  },
+  "beef short rib": {
+   "v": 3,
+   "l": "fre"
+  },
+  "mayonnaise": {
+   "v": 2
+  },
+  "pork belly": {
+   "v": 3,
+   "l": "fre"
+  },
+  "lamb chunks": {
+   "v": 4,
+   "l": "fre"
+  },
+  "lamb shank": {
+   "v": 1,
+   "l": "fre"
+  }
+ },
+ "plan": {
+  "2026-12-31|D": "las"
+ },
+ "sw": {},
+ "keep": [
+  "lbas,lrose",
+  "bass,tprawn"
+ ],
+ "man": [
+  "cider vinegar"
+ ],
+ "prep": [
+  {
+   "id": "mya609gu0",
+   "t": "part",
+   "n": "Frozen garlic",
+   "v": 6,
+   "l": "fri",
+   "c": [
+    "garlic"
+   ]
+  },
+  {
+   "id": "mya7vixd1",
+   "t": "meal",
+   "n": "Pulled pork (sweet barbacoa)",
+   "v": 4,
+   "l": "fre",
+   "c": [],
+   "rid": "pulled",
+   "w": [
+    "tortillas",
+    "rice",
+    "peppers"
+   ]
+  }
+ ],
+ "ver": 4,
+ "at": 1798641755410,
+ "bk": 1798638568394,
+ "dis": {
+  "teri": "2026-12-30",
+  "veg": "2026-12-30",
+  "tprawn": "2026-12-30"
+ },
+ "gh": 1798641764209
+}
