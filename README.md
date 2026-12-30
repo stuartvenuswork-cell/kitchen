@@ -5,7 +5,7 @@ One-page app for kitchen stock, meal planning, shopping and recipes. Everything 
 - **Stock:** cooked meals, part-made items and raw ingredients, in the fridge, freezer, cupboard or spice rack.
 - **Recipes:** core ingredients decide whether a dish can be cooked. Optional extras still go on the shopping list.
 - **Links between dishes:** recipes sort by cuisine, and each shows what it goes well with, scored by shared main ingredients (rarer ones count for more). The optional map loads D3 7.9.0 from cdnjs, so it needs a connection.
-- **Plates and cook-ups:** a plate is a cooked protein, veg, starch and sauce. The Prep tab builds plates from cooked portions (saved on the plan as `b:id,id`) and keeps a batch-cooking list (`S.batch`) whose ingredients go on the shopping list.
+- **Plates and cook-ups:** a plate is a cooked protein, veg, starch and sauce. The Prep tab builds plates from cooked portions (saved on the plan as `b:id,id`) and from recipes still to cook (`r~recipeId`, swapped for the real portions once cooked). Ideas are ranked by shared ingredients, cuisine, what the dish is served with and extra shopping. It also keeps a batch-cooking list (`S.batch`) whose ingredients go on the shopping list.
 - **Quick add:** the Shop tab takes typed items like `2 tins of tomatoes` or `400g beef mince`, as bought or to buy.
 - **Meal prep:** cooked portions and prepped ingredients count towards recipes that use them.
 - **Look-alikes and new recipes:** two recipes are shown side by side; each line of the final recipe is picked from one side, and the Final recipe tab marks what is added, changed or removed before saving.
